@@ -1,0 +1,1 @@
+O projeto simula um site de academia com desenvolvimento front-end, utilizando javascript+react com conceitos de router 

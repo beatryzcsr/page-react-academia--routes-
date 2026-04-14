@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+
+:root{
+    --cor-card:rgb(94, 92, 90);
+    --titulos: #fffafd;
+}
+
+.card{
+    display: flex;
+    background-color: var(--cor-card);
+    flex-direction: row;
+    margin: 30px;
+    height: 17.5rem;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0, 8px, 24px rgba(0, 0, 0, 0.15);
+}
+
+.titulo {
+    color: var(--titulos);
+    font-family: "Bebas Neue", sans-serif; 
+    margin: 5px;
+    font-size: 25px;
+    position: absolute;
+    background-color: rgb(94, 92, 90);
+}
+
+ img{
+    width: 280px;
+    height: 280px;
+}
+
+.content {
+font-family: "Roboto Slab", serif;
+font-size: 15px;
+padding: 10px;
+text-align: justify;
+ display: flex;
+ color:white;
+ width: 250px;
+ margin-left:280px;
+ margin-top: -200px;
+ 
+}
+
+.bottom {
+    display: flex;
+}
+

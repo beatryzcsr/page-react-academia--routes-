@@ -1,0 +1,21 @@
+.sobrePage {
+    border-top: 6px solid rgb(0, 0, 0);
+    justify-self: center;
+
+  p{
+    border-top: 3px solid rgb(0, 0, 0);
+    text-align: justify;
+    align-self: center;
+    margin:40px;
+    font-family: "Roboto Slab", serif, sans-serif;
+  }
+
+
+}
+
+.title {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2rem;
+    color: #565555;;
+    justify-self: center;
+}

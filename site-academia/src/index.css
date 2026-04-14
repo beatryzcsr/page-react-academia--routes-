@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Sekuya&display=swap');
+
+
+:root {
+    font-family:Arial, Helvetica, sans-serif;
+    color: #1f2937;
+    background: white;
+    line-height: 1.5;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(75, 75, 75);
+    margin: 0;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+.app-shell {
+    min-height: 100vh;
+}
+
+.topbar {
+    background:rgb(111, 111, 111);
+    color:white;
+    padding: 24px;
+
+    img{
+        margin-left: 360px;
+        width: 100px;
+        height: auto;
+        position: absolute;
+    }
+}
+
+.topbar h1{
+    margin: 0 0 16px;
+    font-size: 1.8rem;
+    justify-self:center;
+      font-family: "Sekuya", system-ui;
+      color: rgb(255, 255, 255);
+}
+
+.menu {
+    display: flex;
+    gap:12px;
+      justify-self:center;
+
+}
+
+.menu a {
+    color:white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.menu a:hover {
+    background: rgb(234, 228, 228);
+    color: black;
+}
+
+.content {
+    padding: 24px;
+}
+
+.page {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 720px;
+    box-shadow: 0 10px 30px white;
+}
+
+.footer {
+   width: 100%;
+   background-color: #000000;
+   color: white;
+   padding: 15px;
+   margin-top: 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}

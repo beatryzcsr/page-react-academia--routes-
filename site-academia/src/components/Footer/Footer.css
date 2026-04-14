@@ -1,0 +1,11 @@
+.footer {
+  background-color: rgb(25, 41, 133);
+}
+
+.direitos {
+  display: flex;
+  justify-content: center;
+  color: rgb(54, 85, 186);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}

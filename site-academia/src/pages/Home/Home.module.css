@@ -1,0 +1,16 @@
+
+.homePage {
+    border-top: 6px solid rgb(0, 0, 0);
+    justify-self: center;
+    font-family: "Roboto Slab", serif;
+    width: 50rem;
+    
+}
+
+.title {
+    color: rgb(94, 92, 90);
+     font-family: "Bebas Neue", sans-serif; 
+     font-size: 35px;
+    
+}
+
